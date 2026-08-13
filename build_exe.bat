@@ -2,7 +2,7 @@
 setlocal
 
 echo ============================================
-echo  Atlas Animator - Build EXE
+echo  VRC Atlas Reanimator - Build EXE
 echo ============================================
 echo.
 
@@ -43,16 +43,16 @@ if errorlevel 1 goto :error
 pip install pyinstaller
 if errorlevel 1 goto :error
 
-echo [4/4] Building AtlasAnimator.exe with PyInstaller...
-echo If this fails with "Access is denied", make sure AtlasAnimator.exe
+echo [4/4] Building VRCAtlasReanimator.exe with PyInstaller...
+echo If this fails with "Access is denied", make sure VRCAtlasReanimator.exe
 echo is not currently running, then run this script again.
-pyinstaller AtlasAnimator.spec
+pyinstaller VRCAtlasReanimator.spec
 if errorlevel 1 goto :error
 
 echo.
 echo ============================================
 echo  Build complete!
-echo  Output: dist\AtlasAnimator.exe
+echo  Output: dist\VRCAtlasReanimator.exe
 echo ============================================
 goto :end
 

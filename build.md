@@ -1,4 +1,4 @@
-# Building Atlas Animator
+# Building VRC Atlas Reanimator
 
 ## 1. Prerequisites
 
@@ -25,19 +25,19 @@ python -m atlas_animator.main
 pytest tests/
 ```
 
-## 5. Build a standalone AtlasAnimator.exe
+## 5. Build a standalone VRCAtlasReanimator.exe
 
 Quick option: double-click `build_exe.bat` in this folder. It creates the
 venv if needed, installs dependencies, and runs PyInstaller for you. Make
-sure `AtlasAnimator.exe` is fully closed first.
+sure `VRCAtlasReanimator.exe` is fully closed first.
 
 Manual option:
 
 ```
-pyinstaller AtlasAnimator.spec
+pyinstaller VRCAtlasReanimator.spec
 ```
 
-Output goes to `dist/AtlasAnimator.exe` -- a single self-contained file
+Output goes to `dist/VRCAtlasReanimator.exe` -- a single self-contained file
 (~65 MB, bundles Python + PySide6/Qt + numpy + Pillow). Nothing else needs
 to ship alongside it; it's portable, just copy the one file. The tradeoff
 is a slightly slower cold start each launch, since PyInstaller unpacks
@@ -46,18 +46,18 @@ itself to a temp directory every time -- confirmed acceptable in practice
 
 If you'd rather have a faster-starting folder build instead, split the
 spec's `EXE(...)` call into `EXE(..., exclude_binaries=True)` followed by a
-`COLLECT(exe, a.binaries, a.zipfiles, a.datas, name='AtlasAnimator')` step;
-output then goes to `dist/AtlasAnimator/AtlasAnimator.exe` and you ship the
-whole `dist/AtlasAnimator/` folder.
+`COLLECT(exe, a.binaries, a.zipfiles, a.datas, name='VRCAtlasReanimator')` step;
+output then goes to `dist/VRCAtlasReanimator/VRCAtlasReanimator.exe` and you ship the
+whole `dist/VRCAtlasReanimator/` folder.
 
 ### Troubleshooting
 
-- **`PermissionError: [WinError 5] Access is denied: 'dist\AtlasAnimator.exe'`**:
+- **`PermissionError: [WinError 5] Access is denied: 'dist\VRCAtlasReanimator.exe'`**:
   the previous build of the exe is still running (Windows locks a running
-  executable's file). Close AtlasAnimator.exe completely -- check the
+  executable's file). Close VRCAtlasReanimator.exe completely -- check the
   taskbar/Task Manager, not just the window -- then rebuild.
 - **"Failed to execute script" / blank window on launch**: run the built
-  exe from a terminal (`dist\AtlasAnimator\AtlasAnimator.exe`) instead of
+  exe from a terminal (`dist\VRCAtlasReanimator\VRCAtlasReanimator.exe`) instead of
   double-clicking, so you can see the traceback. This is almost always a
   PySide6 plugin path issue; PyInstaller's PySide6 hook normally handles it
   automatically, but if not, add `--collect-all PySide6` to the build.
@@ -79,5 +79,5 @@ Already wired up: `assets/icon.ico` is the app icon (regenerate/tweak it
 with `assets/make_icon.py`, a small Pillow script), and `version_info.txt`
 supplies the Windows version resource (company/product/file version --
 shown in File Explorer's Properties > Details tab). Both are referenced
-from `AtlasAnimator.spec`'s `EXE(...)` call; rebuild after changing
+from `VRCAtlasReanimator.spec`'s `EXE(...)` call; rebuild after changing
 either.

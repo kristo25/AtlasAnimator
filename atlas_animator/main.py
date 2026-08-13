@@ -1,4 +1,4 @@
-"""Atlas Animator entry point."""
+"""VRC Atlas Reanimator entry point."""
 from __future__ import annotations
 
 import logging
@@ -95,7 +95,7 @@ def _install_crash_guard() -> None:
             QMessageBox.critical(
                 None,
                 "Unexpected error",
-                "Something went wrong, but Atlas Animator will stay open.\n\n"
+                "Something went wrong, but VRC Atlas Reanimator will stay open.\n\n"
                 f"{exc_value}",
             )
         except Exception:  # noqa: BLE001 - the crash guard itself must never crash
@@ -111,7 +111,7 @@ def main() -> int:
     )
 
     app = QApplication(sys.argv)
-    app.setApplicationName("Atlas Animator")
+    app.setApplicationName("VRC Atlas Reanimator")
     app.setApplicationVersion(__version__)
     app.setStyleSheet(DARK_STYLESHEET)
 

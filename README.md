@@ -1,13 +1,13 @@
-# Atlas Animator
+# VRC Atlas Reanimator
 
 Turn a sprite sheet / texture atlas image into an animated GIF. Drop in the
-atlas, Atlas Animator figures out the individual frames on its own, you
+atlas, VRC Atlas Reanimator figures out the individual frames on its own, you
 preview the animation, and export -- no manual row/column/frame-size entry
 required.
 
 ## Download & run
 
-1. Grab `AtlasAnimator.exe` (see Releases, or wherever this was shared with
+1. Grab `VRCAtlasReanimator.exe` (see Releases, or wherever this was shared with
    you).
 2. Double-click it. No installer, no Python, nothing else to set up --
    it's a single self-contained file.
@@ -24,7 +24,7 @@ anyway**. You'll only see this once per version.
 
 1. Drag an atlas image (PNG, JPG/JPEG, or WEBP) onto the window, or use
    **Browse Image**.
-2. Atlas Animator analyzes it automatically and shows the detected frames
+2. VRC Atlas Reanimator analyzes it automatically and shows the detected frames
    as numbered boxes over the atlas, along with a confidence score.
 3. The animation starts previewing right away, looping continuously.
 4. Adjust **FPS** (1-120) to change playback speed -- it updates live.

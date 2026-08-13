@@ -1,7 +1,7 @@
 # UTF-8
 #
-# Windows version-resource info for AtlasAnimator.exe, embedded by
-# PyInstaller (see AtlasAnimator.spec's `version=` argument). Purely
+# Windows version-resource info for VRCAtlasReanimator.exe, embedded by
+# PyInstaller (see VRCAtlasReanimator.spec's `version=` argument). Purely
 # cosmetic/metadata -- lets Windows Explorer's file Properties > Details
 # tab show a real company/product/version instead of nothing, and gives
 # the .exe a version number Windows itself recognizes. Regenerate with
@@ -25,12 +25,12 @@ VSVersionInfo(
           "040904B0",
           [
             StringStruct("CompanyName", "kissou"),
-            StringStruct("FileDescription", "Atlas Animator - sprite atlas frame detection & GIF export"),
+            StringStruct("FileDescription", "VRC Atlas Reanimator - sprite atlas frame detection & GIF export"),
             StringStruct("FileVersion", "1.0.0.0"),
-            StringStruct("InternalName", "AtlasAnimator"),
+            StringStruct("InternalName", "VRCAtlasReanimator"),
             StringStruct("LegalCopyright", "Copyright (c) 2026 kissou. MIT License."),
-            StringStruct("OriginalFilename", "AtlasAnimator.exe"),
-            StringStruct("ProductName", "Atlas Animator"),
+            StringStruct("OriginalFilename", "VRCAtlasReanimator.exe"),
+            StringStruct("ProductName", "VRC Atlas Reanimator"),
             StringStruct("ProductVersion", "1.0.0.0"),
           ],
         )

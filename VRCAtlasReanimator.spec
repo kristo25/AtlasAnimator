@@ -1,5 +1,5 @@
 # -*- mode: python ; coding: utf-8 -*-
-# Build with: pyinstaller AtlasAnimator.spec
+# Build with: pyinstaller VRCAtlasReanimator.spec
 # See build.md for full instructions.
 
 block_cipher = None
@@ -25,7 +25,7 @@ exe = EXE(
     a.zipfiles,
     a.datas,
     [],
-    name='AtlasAnimator',
+    name='VRCAtlasReanimator',
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,

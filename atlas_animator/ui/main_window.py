@@ -47,7 +47,7 @@ logger = logging.getLogger("atlas_animator.ui.main_window")
 class MainWindow(QMainWindow):
     def __init__(self):
         super().__init__()
-        self.setWindowTitle(f"Atlas Animator v{__version__}")
+        self.setWindowTitle(f"VRC Atlas Reanimator v{__version__}")
         self.setAcceptDrops(True)
         self._thread_pool = QThreadPool.globalInstance()
 
